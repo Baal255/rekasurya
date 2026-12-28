@@ -1,6 +1,6 @@
 # PANDUAN ARSITEKTUR FIRMWARE — REKASURYA (`ESP32-WROOM-32E`)
 
-> **Peringatan Jujur Pengujian Fisik:** Firmware dalam folder `firmware/` telah disusun secara modular berdasarkan `ARSITEKTUR BOARD REKASURYA.pdf` dan dapat diinstansiasi memakai `MockHardwareHal`. **Firmware ini belum dikompilasi di mesin lokal (tidak tersedia compiler C++ / PlatformIO lokal) dan belum diuji pada perangkat keras fisik.**
+> **Peringatan Jujur Pengujian Fisik:** Firmware dalam folder `firmware/` telah disusun secara modular berdasarkan `ARSITEKTUR BOARD REKASURYA.pdf` dan dapat diinstansiasi memakai `MockHardwareHal`. **Logika firmware dikompilasi dan diuji di komputer (host, `g++` C++17) melalui CI, tetapi belum diuji pada perangkat keras fisik.** Dokumen arsitektur board adalah berkas internal tim dan tidak disertakan di repository ini.
 
 ---
 

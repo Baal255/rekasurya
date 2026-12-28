@@ -53,4 +53,4 @@ Deployment produksi `dpl_B4ynCVTv4PtMFfa5bdnr1apVy3dQ` pada proyek `prj_ijwS4UeV
 
 - `/`, `/console`, `/api/overview`, `/devices/SRG-009`, `/api/devices/SRG-009`, dan `/energy` mengembalikan **HTTP 200 OK** tanpa dinding login maupun error native `better-sqlite3`.
 - Aset `/rekasurya-logo-on-dark.png` termuat (`naturalWidth > 0`) dan seluruh data SQLite awal (`18` tiang, `4` gangguan, `4` Work Order, `Rp 486.678.400/thn`) tampil lengkap dengan **0** `console.error`, **0** `pageerror`, dan **0** respons HTTP `>= 400`.
-- Bukti visual: [after-14-vercel-production.png](file:///c:/Users/LENOVO/Documents/Antigravity/Hackathon%20UNS/docs/visual-qa/after/after-14-vercel-production.png) dan [after-15-vercel-console.png](file:///c:/Users/LENOVO/Documents/Antigravity/Hackathon%20UNS/docs/visual-qa/after/after-15-vercel-console.png).
+- Bukti visual: [after-14-vercel-production.png](visual-qa/after/after-14-vercel-production.png) dan [after-15-vercel-console.png](visual-qa/after/after-15-vercel-console.png).

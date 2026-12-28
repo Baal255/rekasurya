@@ -136,7 +136,7 @@ function isWhiteWordmarkPixel(r, g, b) {
 
 function main() {
   const root = process.cwd();
-  const srcPath = path.join(root, "REKASURYA LOGO.png");
+  const srcPath = path.join(root, "docs", "brand", "rekasurya-logo.png");
   const pubDir = path.join(root, "public");
   fs.mkdirSync(pubDir, { recursive: true });
 
