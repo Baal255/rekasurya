@@ -114,8 +114,15 @@ int main() {
     ctrl.stepCycle(60, true);
     assert(hal.lastPwmPct() >= ElectricalLimits::PWM_MIN_SAFE_PCT);
 
-    // Uji UVLO (< 22V) -> masuk deep sleep
+    // Uji UVLO (< 22V). Tegangan disaring median 5 sampel, jadi dua sampel rendah
+    // belum boleh memicu deep sleep dan sampel rendah ketiga harus memicunya.
     night.battVoltageV = 21.6f;
+    for (int i = 0; i < 2; ++i) {
+      hal.setNextFrame(night);
+      ctrl.stepCycle(60, true);
+      assert(ctrl.state() != FirmwareState::UVLO_DEEP_SLEEP);
+      assert(!hal.deepSleepRequested());
+    }
     hal.setNextFrame(night);
     ctrl.stepCycle(60, true);
     assert(ctrl.state() == FirmwareState::UVLO_DEEP_SLEEP);

@@ -1,6 +1,6 @@
 # KEBUTUHAN HARDWARE, VERIFIKASI DESAIN & RESOLUSI KONFLIK DOKUMEN
 
-Dokumen ini memverifikasi kesesuaian implementasi perangkat lunak dan firmware REKASURYA terhadap dokumen sumber primer (`Proposal_REKASURYA_Retrofit_v1.pdf`, `ARSITEKTUR BOARD REKASURYA.pdf`, `FITURPEMENANG_KIT SURYA.pdf`) serta referensi pendukung (`AURORA_Control Board.png`, `Draf_Proposal_REKASURYA_UNS_Hackathon_2026.pdf`), dan mencatat konflik antar-dokumen secara transparan.
+Dokumen ini memverifikasi kesesuaian implementasi perangkat lunak dan firmware REKASURYA terhadap dokumen sumber primer (`Proposal_REKASURYA_Retrofit_v1.pdf`, `ARSITEKTUR BOARD REKASURYA.pdf`, `FITURPEMENANG_KIT SURYA.pdf`) serta referensi pendukung (`AURORA_Control Board.png`, `Draf_Proposal_REKASURYA_UNS_Hackathon_2026.pdf`), dan mencatat konflik antar-dokumen secara transparan. Dokumen sumber tersebut adalah berkas internal tim dan tidak disertakan di repository ini.
 
 ---
 
